@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xxs">2dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_base">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="spacing_section">64dp</dimen>
+
+    <!-- Corner Radii -->
+    <dimen name="radius_xs">4dp</dimen>
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">14dp</dimen>
+    <dimen name="radius_lg">20dp</dimen>
+    <dimen name="radius_xl">32dp</dimen>
+    <dimen name="radius_full">999dp</dimen>
+
+    <!-- Component Heights -->
+    <dimen name="height_button">48dp</dimen>
+    <dimen name="height_search_orb">48dp</dimen>
+    <dimen name="height_input">56dp</dimen>
+    <dimen name="height_search_pill">64dp</dimen>
+
+    <!-- Type Scale -->
+    <dimen name="text_rating_display">64sp</dimen>
+    <dimen name="text_display_xl">28sp</dimen>
+    <dimen name="text_display_lg">22sp</dimen>
+    <dimen name="text_display_md">21sp</dimen>
+    <dimen name="text_display_sm">20sp</dimen>
+    <dimen name="text_title_md">16sp</dimen>
+    <dimen name="text_body_md">16sp</dimen>
+    <dimen name="text_body_sm">14sp</dimen>
+    <dimen name="text_caption_sm">13sp</dimen>
+    <dimen name="text_badge">11sp</dimen>
+</resources>
